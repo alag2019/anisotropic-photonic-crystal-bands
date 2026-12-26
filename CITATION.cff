@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Bands of anisotropic photonic crystals"
+type: software
+authors:
+  - family-names: "Alagappan"
+    given-names: "Gandhi"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Alagappan"
+      given-names: "G."
+    - family-names: "Sun"
+      given-names: "X. W."
+    - family-names: "Sun"
+      given-names: "H. D."
+  title: "Symmetry of the Eigenstates in an Anisotropic Photonic Crystal"
+  journal: "Phys. Rev. B"
+  volume: 77
+  start: "195117"
+  year: 2008
+  doi: "10.1103/PhysRevB.77.195117"
+references:
+  - type: article
+    authors:
+      - family-names: "Alagappan"
+        given-names: "G."
+      - family-names: "Sun"
+        given-names: "X. W."
+      - family-names: "Yu"
+        given-names: "M. B."
+      - family-names: "Shum"
+        given-names: "P."
+    title: "Engineering the Band Gap of Two-Dimensional Anisotropic Photonic Crystal"
+    journal: "J. Opt. Soc. Am. B"
+    volume: 23
+    start: "1478"
+    year: 2006
+    doi: "10.1364/JOSAB.23.001478"
+  - type: article
+    authors:
+      - family-names: "Alagappan"
+        given-names: "G."
+      - family-names: "Sun"
+        given-names: "X. W."
+      - family-names: "Yu"
+        given-names: "M. B."
+      - family-names: "Shum"
+        given-names: "P."
+    title: "Symmetry Properties of Two-Dimensional Anisotropic Photonic Crystal"
+    journal: "J. Opt. Soc. Am. A"
+    volume: 23
+    start: "2002"
+    year: 2006
+    doi: "10.1364/JOSAA.23.002002"
